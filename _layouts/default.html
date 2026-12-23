@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>{{ page.title }} | Varsha Ekka</title>
+    <meta name="description" content="Personal portfolio of Varsha Ekka, BCA student and aspiring software developer.">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
+</head>
+
+<body>
+
+<header class="site-header">
+    <nav class="navbar">
+        <a class="logo" href="{{ '/' | relative_url }}">
+            varsha<span>.</span>
+        </a>
+
+        <div class="nav-links">
+            <a href="{{ '/' | relative_url }}">Home</a>
+            <a href="{{ '/about/' | relative_url }}">About</a>
+            <a href="{{ '/projects/' | relative_url }}">Projects</a>
+            <a href="{{ '/skills/' | relative_url }}">Skills</a>
+            <a href="{{ '/contact/' | relative_url }}" class="nav-contact">Let's Connect ↗</a>
+        </div>
+    </nav>
+</header>
+
+<main class="main-content">
+    {{ content }}
+</main>
+
+<footer class="site-footer">
+    <div class="footer-inner">
+        <a class="logo" href="{{ '/' | relative_url }}">varsha<span>.</span></a>
+
+        <p>Curious mind. Creative thinking. Continuous learning.</p>
+
+        <div class="footer-links">
+            <a href="https://github.com/VarshaEkka" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+            <a href="https://www.linkedin.com/in/varsha-ekka-568785291/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+        </div>
+    </div>
+
+    <div class="copyright">
+        © {{ site.time | date: "%Y" }} Varsha Ekka. Made with curiosity.
+    </div>
+</footer>
+
+</body>
+</html>
