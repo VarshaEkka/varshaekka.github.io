@@ -9,7 +9,7 @@ title: Home
 
 **Curious about technology. Driven by ideas. Always building something new.**
 
-I'm an undergraduate BCA student at Techno India University, West Bengal, with a growing interest in software development, artificial intelligence and emerging technologies.
+I'm an undergraduate BCA student and an aspiring Machine Learning Engineer, with a growing interest in software development, artificial intelligence and emerging technologies.
 
 I enjoy exploring how technology works, experimenting with different tools and turning ideas into practical applications. From developing web applications to exploring machine learning, I'm constantly looking for opportunities to learn, build and improve.
 
@@ -17,8 +17,6 @@ I enjoy exploring how technology works, experimenting with different tools and t
 
 - Software Development
 - Artificial Intelligence & Machine Learning
-- Web Development
-- Cybersecurity
 - Data Science & Emerging Technologies
 
 ### Beyond the Code

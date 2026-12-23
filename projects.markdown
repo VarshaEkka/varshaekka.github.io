@@ -23,35 +23,7 @@ The application analyses submitted URLs and presents threat-related information 
 - Implemented features for analysing URLs and presenting detection results.
 - Focused on creating an intuitive and user-friendly experience.
 
-## 02. SOCIO-AID — Cyberbullying Complaint Platform
-
-**Technologies:** HTML, CSS, JavaScript, Bootstrap
-
-SOCIO-AID is a website concept designed to provide a platform for reporting cyberbullying incidents while promoting awareness and safer digital interactions.
-
-The project focuses on creating an accessible interface where users can explore information and register complaints.
-
-**Key Features:**
-- Cyberbullying complaint registration.
-- Structured and user-friendly reporting interface.
-- Awareness and educational information sections.
-- Responsive web design.
-
-## 03. Student Dashboard
-
-**Technologies:** AngularJS, HTML, CSS, JavaScript
-
-An interactive student dashboard developed to explore frontend development and dynamic web application functionality.
-
-The application brings essential student information and academic calculations together in a simple interface.
-
-**Key Features:**
-- Student information display.
-- Academic marks calculation.
-- Dynamic and interactive user interface.
-- Personalised greeting functionality.
-
-## 04. F1 Race Prediction — Machine Learning Project
+## 02. F1 Race Prediction — Machine Learning Project
 
 **Technologies:** Python, FastF1, Pandas, Machine Learning
 

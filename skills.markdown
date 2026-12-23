@@ -9,39 +9,27 @@ permalink: /skills/
 My technical skill set is evolving through academic coursework, independent learning and hands-on project development.
 
 ## Programming Languages
+Python, Java, JavaScript
 
-- Python
-- Java
-- JavaScript
+## Machine Learning Algorithms
+Linear Regression, Logistic Regression, Decision Trees, Random Forest, Support Vector Machines (SVM), K-Nearest Neighbors (KNN), Naive Bayes, Gradient Boosting, Ensemble Learning
 
-## Web Development
+## Machine Learning & NLP
+Scikit-learn, TF-IDF, Feature Extraction, Data Preprocessing, Feature Engineer-
+ing, Classification, Regression, Model Evaluation
 
-- HTML5
-- CSS3
-- AngularJS
-- Flask
-- Bootstrap
+## Data Analysis
+NumPy, Pandas, Data Cleaning, Exploratory Data Analysis, Data Visualization, Predictive
+Analytics
 
 ## Database Management
-
-- SQLite
-- SQL
+SQLite, MySQL
 
 ## Tools & Technologies
-
-- Git & GitHub
-- Visual Studio Code
-- Jupyter Notebook
-- FastF1
-- SAP ABAP
+Kaggle, Git & GitHub, Visual Studio Code, Jupyter Notebook, Figma, Linux, Microsoft Word, Excel
 
 ## Technical Interests
-
-- Artificial Intelligence & Machine Learning
-- Cybersecurity
-- Data Science
-- Software Engineering
-- Web Application Development
+Artificial Intelligence & Machine Learning, Data Science, Software Engineering
 
 ## Currently Exploring
 
